@@ -1,0 +1,47 @@
+# Build directories
+build/
+cmake-build-*/
+bin/
+obj/
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# macOS
+.DS_Store
+
+# Debug files
+*.log
+*.pdb
+*.ilk
+
+# Temporary files
+*.tmp
+*.bak
+
+# Environment / secrets
+.env
+.env.*
+
+# Test artifacts
+test-results/

@@ -1,1 +1,1 @@
-# Hingshabti-ChatBot
+# Hingshabti Club Assistant
