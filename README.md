@@ -1,8 +1,13 @@
 # Hingshabti Club Chatbot
 
 A simple rule-based chatbot written in C++ using Regular Expressions (`<regex>`).
-<img width="150" height="150" alt="503332031_17848399074481424_662317222749680017_n-2" src="https://github.com/user-attachments/assets/458727ff-51dd-4a5e-bd57-ba433325f054" />
-
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/458727ff-51dd-4a5e-bd57-ba433325f054"
+    alt="Chatbot preview"
+    width="300"
+  />
+</p>
 
 The chatbot is designed to assist Hingshabti Club members and visitors by answering questions about club activities, games, events, and music quizzes.
 
