@@ -2,7 +2,6 @@
 #include <cstdlib>
 #include <vector>
 
-// Turn UTF-8 text into wide text so Armenian letters can be matched.
 static std::wstring toWide(const std::string& text) {
     std::vector<wchar_t> buffer(text.size() + 1);
     size_t length = mbstowcs(buffer.data(), text.c_str(), text.size());
