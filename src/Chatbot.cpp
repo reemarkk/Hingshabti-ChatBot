@@ -1,11 +1,16 @@
 #include "Chatbot.h"
-#include "InputProcessor.h"
+#include "TextCleaner.h"
 
-std::string Chatbot::reply(const std::string& userInput, Intent* outIntent) {
-    std::wstring norm = InputProcessor::normalize(userInput);
-    Intent intent = norm.empty() ? Intent::UNKNOWN : matcher_.match(norm);
-    intent = conv_.resolve(intent, norm);
-    conv_.record(userInput, intent);
-    if (outIntent) *outIntent = intent;
-    return db_.answer(intent);
+Chatbot::Chatbot() : rules_(createRules()) {}
+
+std::string Chatbot::reply(const std::string& userText) {
+    std::wstring text = cleanText(userText);
+
+    for (const Rule& rule : rules_) {
+        if (std::regex_search(text, rule.pattern)) {
+            if (rule.endsChat) quit_ = true;
+            return rule.answer;
+        }
+    }
+    return "Չհասկացա։ Կարող եք հարցնել խաղերի օրվա, ժամի, վայրի, գրանցման, թիմերի կամ նվերների մասին։";
 }
